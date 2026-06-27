@@ -23,7 +23,7 @@ A modern stock market analysis web application built using **Python** and enhanc
 
 ### Dashboard Overview
 
-![Stock Price Analyzer Dashboard](dashboard.png)
+![Stock Price Analyzer Dashboard](Stock Price Analyzer dashboard.png)
 
 ---
 
